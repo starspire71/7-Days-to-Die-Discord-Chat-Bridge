@@ -1,0 +1,13 @@
+# Dishorde's own source - you download this yourself (see README), it
+# isn't bundled here since it's a separate project with its own license.
+index.js
+lib/
+package.json
+package-lock.json
+run.sh
+run_silent.sh
+config.example.json
+
+config.json
+.env
+node_modules/
